@@ -16,5 +16,11 @@
     { "src": "/exif/(.*)", "dest": "/server.js" },
     { "src": "/thumbnails/(.*)", "dest": "/server.js" },
     { "src": "/(.*)", "dest": "/public/$1" }
+  ],
+  "rewrites": [
+    {
+      "source": "/ysl-gallery-portfolio",
+      "destination": "/"
+    }
   ]
 }
