@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <title>YSL Gallery Portfolio</title>
+    <script>
+      (function () {
+        var loc = window.location;
+        var segments = loc.pathname.split('/').filter(Boolean);
+        var basePath = loc.hostname.endsWith('.github.io') && segments.length > 0
+          ? '/' + segments[0] + '/'
+          : '/';
+        try {
+          sessionStorage.setItem('gh-pages-redirect', loc.pathname + loc.search + loc.hash);
+        } catch (e) {}
+        loc.replace(loc.origin + basePath);
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>
